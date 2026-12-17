@@ -12,6 +12,8 @@ ________________________________________
 •	Straight-through Ethernet cables<br>
 ________________________________________
 # Network Topology Diagram
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/bb108cd9-375d-4e7a-a245-87aaf934f954" />
+
 # Description:
 •	PC0 and PC1 belong to VLAN 10 (192.168.10.0/24)<br>
 •	PC2 and PC3 belong to VLAN 20 (192.168.20.0/24)<br>
@@ -87,9 +89,17 @@ Router(config-if)# no shutdown<br>
 ________________________________________
 # Output (Screenshots)
 •	VLAN configuration on the switch<br>
+<img width="1284" height="769" alt="image" src="https://github.com/user-attachments/assets/850010ad-f9b2-4a29-8215-2d49e11be687" />
+
 •	Router subinterface configuration<br>
+<img width="1132" height="503" alt="image" src="https://github.com/user-attachments/assets/b673453a-953a-4c91-9b45-0e4e5bf7d1ce" />
+
 •	PC IP settings<br>
+<img width="951" height="384" alt="image" src="https://github.com/user-attachments/assets/6eb69a79-a2b9-4fd0-83df-0bae49e1439e" />
+
 •	Successful ping between PCs in different VLANs after routing<br>
+<img width="532" height="271" alt="image" src="https://github.com/user-attachments/assets/60529bd9-37a9-4ac7-a3e8-b9b8781e4d4e" />
+
 •	Successful ping between PCs in the same VLAN<br>
 ________________________________________
 # Result
